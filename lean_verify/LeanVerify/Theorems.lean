@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms lorikeet_spectrum_analyzer_reentrancy_blocked
+#print axioms lorikeet_spectrum_analyzer_underpaid_rejected
+#print axioms lorikeet_spectrum_analyzer_zero_owner_rejected
+#print axioms lorikeet_spectrum_analyzer_mint_preserves_cap
+#print axioms lorikeet_spectrum_analyzer_mint_conserves_supply_diff
+end LeanVerify
